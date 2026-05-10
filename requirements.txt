@@ -1,0 +1,5 @@
+differt2d
+jax
+optax
+matplotlib
+numpy
